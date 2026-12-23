@@ -113,9 +113,9 @@ Beyond tech, I enjoy connecting with friends, 🎮 playing video games, 🎵 exp
       <h3 align="center">HiMovies</h3>
       <div align="center">
         <a href="https://github.com/SimranGahra/HiMovies" target="_blank">
-          <img src="https://img.shields.io/badge/View-RESTful_API-black?style=for-the-badge&logo=github" />
+          <img src="https://img.shields.io/badge/View-PHP_Web_App-black?style=for-the-badge&logo=github" />
         </a>
-        <p>A full-featured movie database built on the LAMP stack, complete with RESTful APIs, account management, and authentication. Search for films, manage your watchlist, and interact with the app hosted on a live Linux server.</p>
+        <p>A movie website built on the LAMP stack with PHP and MySQL. Movie details, posters, and trailers come from The Movie Database (TMDB) API. Create an account, confirm it by email, and subscribe to movies, with an admin page for managing users. Previously hosted on a Linux server with Apache, then on AWS EC2.</p>
       </div>
     </td>
     <td width="50%">
